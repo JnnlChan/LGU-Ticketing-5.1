@@ -1,0 +1,6 @@
+{
+  "name": "LGU ICT Help Desk",
+  "description": "LGU ICT Help Desk & Asset Ticketing System MVP",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
